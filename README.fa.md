@@ -468,17 +468,17 @@ Reconstructed code: DKXYZ1
 
 ## 👤 نویسنده و مشارکت‌ها
 
-<table>
+<table dir="rtl">
   <tr>
     <td align="center" width="180">
       <b>امیرحسین حیدری</b><br>
       <sub>نویسنده و نگه‌دارنده پروژه</sub>
     </td>
     <td>
-      <b>🔗 گیت‌هاب:</b> <a href="https://github.com/mr-pylin">@mr-pylin</a><br>
-      <b>🌐 همه پیوندها:</b> <a href="https://linktr.ee/mr_pylin">linktr.ee/mr_pylin</a><br>
-      <b>💬 تلگرام:</b> <a href="https://t.me/python_topics">@python_topics</a><br>
-      <b>📧 ایمیل:</b> <a href="mailto:amirhosseinheydari78@gmail.com">amirhosseinheydari78@gmail.com</a>
+      <b>🔗 گیت‌هاب:</b> <a dir="ltr" href="https://github.com/mr-pylin">@mr-pylin</a><br>
+      <b>🌐 همه پیوندها:</b> <a dir="ltr" href="https://linktr.ee/mr_pylin">linktr.ee/mr_pylin</a><br>
+      <b>💬 تلگرام:</b> <a dir="ltr" href="https://t.me/python_topics">@python_topics</a><br>
+      <b>📧 ایمیل:</b> <a dir="ltr" href="mailto:amirhosseinheydari78@gmail.com">amirhosseinheydari78@gmail.com</a>
     </td>
   </tr>
 </table>
