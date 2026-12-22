@@ -111,12 +111,12 @@ Two main visual variations were observed during the competition.
 - Small **red** smile/crescent symbols are scattered around.
 - The vertical stripes and red symbols fragment character edges and confuse extraction.
 
-<div style="text-align: center; padding-top: 10px;">
-    <img src="images/0006.webp" alt="Initial image variation"
-         style="min-width: 120px; max-width: 240px; height: auto;">
-    <p><em>Figure 1: An example of the initial image variation.</em>
-       [<a href="./images/0006.webp">0006.webp</a>]</p>
-</div>
+<p align="center">
+  <img src="images/0006.webp" alt="Initial image variation" width="240">
+  <br>
+  <em>Figure 1: An example of the initial image variation.</em>
+  [<a href="./images/0006.webp">0006.webp</a>]
+</p>
 
 #### 2. Later Variation
 
@@ -125,12 +125,12 @@ Two main visual variations were observed during the competition.
 - Small **black** smile/crescent symbols are scattered around.
 - The vertical stripes and dark symbols fragment character edges and confuse extraction.
 
-<div style="text-align: center; padding-top: 10px;">
-    <img src="images/0002.webp" alt="Later image variation"
-         style="min-width: 120px; max-width: 240px; height: auto;">
-    <p><em>Figure 2: An example of the later image variation.</em>
-       [<a href="./images/0002.webp">0002.webp</a>]</p>
-</div>
+<p align="center">
+  <img src="images/0001.webp" alt="Later image variation" width="240">
+  <br>
+  <em>Figure 2: An example of the later image variation.</em>
+  [<a href="./images/0001.webp">0001.webp</a>]
+</p>
 
 ## 🎯 The Challenge: Find the Valid Codes
 
@@ -179,18 +179,21 @@ Potential techniques include:
 - Thresholding and binary image generation.
 - Noise suppression and [morphological operations](https://en.wikipedia.org/wiki/Mathematical_morphology).
 
-<div style="text-align: center; padding-top: 10px;">
-    <div style="display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap;">
-        <img src="images/0001.webp" alt="Earlier image variation"
-             style="width: 40%; max-width: 180px; height: auto;">
-        <span style="font-size: 28px;">&#8594;</span>
-        <img src="assets/1/0001.png" alt="Later image variation"
-             style="width: 40%; max-width: 180px; height: auto;">
-    </div>
-    <p style="margin-top: 16px;">
-        <em>Figure 3: <code>0001.webp</code> (noisy red characters) → <code>0001.png</code> (clean binary: white characters on black).</em><br>
-    </p>
-</div>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="images/0001.webp" alt="Earlier image variation" width="180">
+    </td>
+    <td align="center" valign="middle">&#8594;</td>
+    <td align="center" valign="middle">
+      <img src="assets/1/0001.png" alt="Later image variation" width="180">
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <em>Figure 3: <code>0001.webp</code> (noisy red characters) → <code>0001.png</code> (clean binary: white characters on black).</em>
+</p>
 
 ### 2. Character Region Detection
 
@@ -204,27 +207,21 @@ Since the characters follow a fixed two-row arrangement, their approximate locat
 
 The objective is to **isolate the six character regions** while suppressing the randomly distributed Digikala smile symbols.
 
-<div style="text-align: center; padding-top: 10px;">
-    <div style="display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap;">
-        <img src="assets/2/0001_grid.png" alt="Fixed 2x3 ROI grid"
-             style="width: 28%; max-width: 180px; height: auto;">
-        <span style="font-size: 28px;">&#8594;</span>
-        <img src="assets/2/0001_roi.png" alt="Cleaned image with ROI boxes"
-             style="width: 28%; max-width: 180px; height: auto;">
-        <span style="font-size: 28px;">&#8594;</span>
-        <div style="display: flex; align-items: center; width: 40%; max-width: 360px;">
-            <img src="assets/2/0001_roi_0.png" alt="ROI 0" style="width: 12%; height: auto; display: block;">
-            <img src="assets/2/0001_roi_1.png" alt="ROI 1" style="width: 12%; height: auto; display: block;">
-            <img src="assets/2/0001_roi_2.png" alt="ROI 2" style="width: 12%; height: auto; display: block;">
-            <img src="assets/2/0001_roi_3.png" alt="ROI 3" style="width: 12%; height: auto; display: block;">
-            <img src="assets/2/0001_roi_4.png" alt="ROI 4" style="width: 12%; height: auto; display: block;">
-            <img src="assets/2/0001_roi_5.png" alt="ROI 5" style="width: 12%; height: auto; display: block;">
-        </div>
-    </div>
-    <p style="margin-top: 16px;">
-        <em>Figure 5: Character region detection via fixed 2&times;3 ROI grid.</em><br>
-    </p>
-</div>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="assets/2/0001_grid.png" alt="Fixed 2x3 ROI grid" width="180">
+    </td>
+    <td align="center" valign="middle">&#8594;</td>
+    <td align="center" valign="middle">
+      <img src="assets/2/0001_roi.png" alt="Cleaned image with ROI boxes" width="180">
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <em>Figure 4: Character region detection via fixed 2&times;3 ROI grid.</em>
+</p>
 
 ### 3. Character Recognition
 
@@ -236,6 +233,12 @@ After isolating the character regions, several recognition approaches can be exp
 - [Convolutional Neural Networks (CNNs)](https://en.wikipedia.org/wiki/Convolutional_neural_network).
 
 A particularly interesting aspect is the **limited character vocabulary** and the **fixed code structure**, which can simplify the recognition problem.
+
+<p align="center"><img src="assets/2/0001_roi_0.png" alt="ROI 0" width="60"><img src="assets/2/0001_roi_1.png" alt="ROI 1" width="60"><img src="assets/2/0001_roi_2.png" alt="ROI 2" width="60"><img src="assets/2/0001_roi_3.png" alt="ROI 3" width="60"><img src="assets/2/0001_roi_4.png" alt="ROI 4" width="60"><img src="assets/2/0001_roi_5.png" alt="ROI 5" width="60"></p>
+
+<p align="center">
+  <em>Figure 5: Extracted ROI crops (ROI 0&ndash;5).</em>
+</p>
 
 ### 4. Code Reconstruction and Validation
 
@@ -325,7 +328,7 @@ The original **code and documentation** in this repository are licensed under th
 
 The **dataset images** were collected from Digikala's Black Friday Treasure Hunt. Their original copyright and other applicable rights remain with their respective owners.
 
-## 👤 Author
+## 👤 Author & Contributions
 
 <table>
   <tr>
@@ -335,11 +338,14 @@ The **dataset images** were collected from Digikala's Black Friday Treasure Hunt
     </td>
     <td>
       <b>🔗 GitHub:</b> <a href="https://github.com/mr-pylin">@mr-pylin</a><br>
-      <b>📦 Project:</b> Digikala Treasure Hunt<br>
-      <b>💬 Contact:</b> Open an <a href="https://github.com/mr-pylin">issue</a> or reach out via GitHub for questions and discussions.
+      <b>🌐 All links:</b> <a href="https://linktr.ee/mr_pylin">linktr.ee/mr_pylin</a><br>
+      <b>💬 Telegram:</b> <a href="https://t.me/python_topics">@python_topics</a><br>
+      <b>📧 Email:</b> <a href="mailto:amirhosseinheydari78@gmail.com">amirhosseinheydari78@gmail.com</a>
     </td>
   </tr>
 </table>
+
+Found an issue, have a suggestion, or wish to contribute? Your input is **highly valued** - open an issue or reach out through any of the channels above. I look forward to connecting with you! 🏃
 
 <p align="center">
   <a href="https://github.com/mr-pylin">
