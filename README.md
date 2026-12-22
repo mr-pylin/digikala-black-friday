@@ -69,6 +69,22 @@ digikala-treasure-hunt/
 
 > **Note:** The `assets/` directory is intended for README illustrations and documentation images. It is **separate** from the actual dataset.
 
+### Utility Scripts
+
+The repository also includes a small Python utility for generating the README banner.
+
+To install the dependencies:
+
+```bash
+pip install -r assets/scripts/requirements.txt
+```
+
+To regenerate the banner:
+
+```bash
+python assets/scripts/generate_banner.py
+```
+
 ### Metadata
 
 The dataset includes a metadata file (`metadata.csv`) that preserves the relationship between the sequentially renamed images and their original filenames and product identifiers.
