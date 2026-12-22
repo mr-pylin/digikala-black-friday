@@ -1,5 +1,7 @@
 # Digikala Treasure Hunt 🔎
 
+🌐 **Languages:** **English** | [فارسی](README.fa.md)
+
 <p align="center">
   <img src="assets/banner.png" alt="Digikala Treasure Hunt Dataset Banner" width="100%">
 </p>
@@ -208,7 +210,7 @@ Potential techniques include:
 </table>
 
 <p align="center">
-  <em>Figure 3: <code>0001.webp</code> (noisy red characters) → <code>0001.png</code> (clean binary: white characters on black).</em>
+  <em>Figure 3: Conversion of a color image containing noisy red characters to a binary image with white characters on a black background.</em>
 </p>
 
 ### 2. Character Region Detection
