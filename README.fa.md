@@ -453,7 +453,7 @@ Reconstructed code: DKXYZ1
 ## 📚 مطالعه بیشتر و منابع
 
 - [مستندات OpenCV](https://docs.opencv.org) - پیش‌پردازش تصویر، قطعه‌بندی، مورفولوژی و کانتورها.
-- [راهنمای کاربر scikit-image](https://scikit-image.org/docs/stable/user_guide.html) - پردازش تصویر و استخراج ویژگی.
+- [راهنمای کاربر scikit-image](https://scikit-image.org/docs/stable/user_guide/) - پردازش تصویر و استخراج ویژگی.
 - [آموزش‌های PyTorch](https://pytorch.org/tutorials/) - ساخت مدل‌های بازشناسی کاراکتر مبتنی بر CNN.
 - [مطالعه فشرده‌سازی WebP](https://developers.google.com/speed/webp) - قالب تصویری مورد استفاده در مجموعه‌داده.
 - [ده مورد برتر امنیت API در OWASP](https://owasp.org/API-Security/) - کنترل دسترسی API و ملاحظات پیشگیری از سوءاستفاده.

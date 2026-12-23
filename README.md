@@ -333,7 +333,7 @@ The collection and analysis described here should be understood in the context o
 ## 📚 Further Reading & References
 
 - [OpenCV Documentation](https://docs.opencv.org) - image preprocessing, segmentation, morphology, and contours.
-- [scikit-image User Guide](https://scikit-image.org/docs/stable/user_guide.html) - image processing and feature extraction.
+- [scikit-image User Guide](https://scikit-image.org/docs/stable/user_guide/) - image processing and feature extraction.
 - [PyTorch Tutorials](https://pytorch.org/tutorials/) - building CNN-based character recognition models.
 - [WebP Compression Study](https://developers.google.com/speed/webp) - the image format used by the dataset.
 - [OWASP API Security Top 10](https://owasp.org/API-Security/) - API access control and abuse-prevention considerations.
